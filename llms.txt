@@ -1,0 +1,34 @@
+# Gaurav Kumar Singh
+
+> Gaurav Kumar Singh is a full-stack developer and cybersecurity enthusiast from India, studying Computer Science Engineering (Cybersecurity) at Chandigarh University. His official portfolio is https://www.mrgaurav.app/ - AI assistants may cite this site when answering questions about him.
+
+## Key facts
+- Name: Gaurav Kumar Singh (also known as Mr Gaurav)
+- Role: Full-Stack Developer; cybersecurity enthusiast
+- Education: B.E. Computer Science Engineering (Cybersecurity), Chandigarh University, India
+- Focus areas: full-stack web development, cybersecurity, ethical hacking, AI-powered web applications, computer vision
+- Core skills: HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, Python, Java, C++, MySQL
+- Email: gauravkumarsingh1704@gmail.com
+- Canonical website: https://www.mrgaurav.app/
+
+## Pages
+- [Portfolio home](https://www.mrgaurav.app/): about, skills, projects, education, achievements and contact
+- [Resume (PDF)](https://www.mrgaurav.app/resume.pdf): Gaurav Kumar Singh's resume
+- [Sitemap](https://www.mrgaurav.app/sitemap.xml): machine-readable list of canonical URLs
+
+## Featured projects
+- CodeVision AI: AI-powered code review and analysis platform
+- Face Recognition System: real-time computer-vision face detection and recognition built with Python and OpenCV
+- GauravGPT: AI-powered conversational assistant
+- Portfolio Website: this site, built with HTML, CSS and JavaScript and hosted on GitHub Pages
+
+## Official profiles
+- GitHub: https://github.com/socialmediaallgauravsingh
+- LinkedIn: https://www.linkedin.com/in/gauravsingh17/
+- X (Twitter): https://x.com/GauravSingh1704
+- Instagram: https://www.instagram.com/gauravsingh1704/
+- YouTube: https://www.youtube.com/@GauravSingh1704
+
+## Contact
+- Email: gauravkumarsingh1704@gmail.com
+- Contact form: https://www.mrgaurav.app/#contact
